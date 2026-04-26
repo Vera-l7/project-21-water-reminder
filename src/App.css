@@ -1,0 +1,38 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #eee; min-height: 100vh; }
+.app { max-width: 500px; margin: 0 auto; padding: 20px; }
+header { text-align: center; padding: 20px; border-bottom: 1px solid #333; margin-bottom: 20px; }
+header h1 { font-size: 24px; color: #4fc3f7; }
+header p { color: #888; font-size: 14px; }
+main { display: flex; flex-direction: column; gap: 20px; }
+section { background: rgba(255,255,255,0.05); border-radius: 12px; padding: 20px; }
+h2 { font-size: 16px; color: #4fc3f7; margin-bottom: 15px; }
+.progress-circle { position: relative; width: 180px; height: 180px; margin: 0 auto 20px; }
+.progress-circle svg { transform: rotate(-90deg); }
+.progress-bg { fill: none; stroke: rgba(255,255,255,0.1); stroke-width: 8; }
+.progress-bar { fill: none; stroke: #4fc3f7; stroke-width: 8; stroke-linecap: round; transition: stroke-dasharray 0.5s ease; }
+.progress-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+.percent { font-size: 36px; font-weight: bold; color: #4fc3f7; }
+.intake { font-size: 14px; color: #888; }
+.goal-info { display: flex; justify-content: space-around; margin-bottom: 15px; }
+.goal-info p { text-align: center; }
+.goal-info strong { color: #4fc3f7; font-size: 18px; }
+.goal-input { width: 100%; background: rgba(255,255,255,0.1); border: 1px solid #333; color: #fff; padding: 10px; border-radius: 8px; text-align: center; }
+.reminder-list { display: flex; flex-direction: column; gap: 8px; }
+.reminder-item { display: flex; align-items: center; gap: 10px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 8px; transition: 0.3s; }
+.reminder-item.completed { opacity: 0.6; background: rgba(76, 175, 80, 0.1); }
+.reminder-item .time { font-weight: bold; color: #4fc3f7; min-width: 50px; }
+.reminder-item .amount { flex: 1; color: #aaa; }
+.check-btn { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #4fc3f7; background: transparent; color: #4fc3f7; cursor: pointer; font-size: 14px; }
+.check-btn.checked { background: #4caf50; border-color: #4caf50; color: #fff; }
+.delete-btn { background: transparent; border: none; color: #ff6b6b; cursor: pointer; font-size: 18px; }
+.add-form { display: flex; gap: 8px; margin-top: 10px; }
+.add-form input { flex: 1; background: rgba(255,255,255,0.1); border: 1px solid #333; color: #fff; padding: 10px; border-radius: 6px; }
+.add-form button { background: #4fc3f7; border: none; color: #0f3460; padding: 10px 15px; border-radius: 6px; cursor: pointer; }
+.add-btn { width: 100%; background: rgba(79, 195, 247, 0.2); border: 1px solid #4fc3f7; color: #4fc3f7; padding: 12px; border-radius: 8px; cursor: pointer; margin-top: 10px; }
+.stats .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.stat-item { background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; text-align: center; }
+.stat-value { font-size: 24px; font-weight: bold; color: #4fc3f7; }
+.stat-label { font-size: 12px; color: #888; }
+.reset-btn { width: 100%; background: rgba(255, 107, 107, 0.2); border: 1px solid #ff6b6b; color: #ff6b6b; padding: 12px; border-radius: 8px; cursor: pointer; }
+footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
